@@ -8,6 +8,9 @@ This repository contains the Homebrew formula for [ctrlSPEAK](https://github.com
 # Add the tap
 brew tap patelnav/ctrlspeak
 
+# Trust the tap (Homebrew needs this for third-party taps)
+brew trust patelnav/ctrlspeak
+
 # Install ctrlSPEAK
 brew install ctrlspeak
 
