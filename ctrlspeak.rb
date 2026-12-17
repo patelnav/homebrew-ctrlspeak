@@ -1,8 +1,8 @@
 class Ctrlspeak < Formula
   desc "Minimal speech-to-text utility for macOS"
   homepage "https://github.com/patelnav/ctrlspeak"
-  url "https://github.com/patelnav/ctrlspeak/archive/refs/tags/v1.9.0.tar.gz"
-  sha256 "752269c2fd384c020357e10506704b17e9fef14892dd5c4dfee2e5b168ba0266"
+  url "https://github.com/patelnav/ctrlspeak/archive/refs/tags/v1.10.0.tar.gz"
+  sha256 "1194c72c729ac75d79ca310ef1649589ad7ddde5224ae74b16567dd5f4b5626a"
   license "MIT"
   head "file:///Users/navpatel/Developer/ctrlspeak", using: :git, branch: "main"
 
@@ -40,6 +40,7 @@ class Ctrlspeak < Formula
         system uv_executable, "pip", "install", "-r", "requirements.txt", "--verbose"
         system uv_executable, "pip", "install", "-r", "requirements-mlx.txt", "--verbose"
         system uv_executable, "pip", "install", "-r", "requirements-cohere-mlx.txt", "--verbose"
+        system uv_executable, "pip", "install", "-r", "requirements-cohere-nano.txt", "--verbose"
 
         if build.with? "nvidia"
           ohai "Installing NVIDIA requirements"
@@ -60,6 +61,7 @@ class Ctrlspeak < Formula
       system venv/"bin/pip", "install", "-r", "requirements.txt", "-v"
       system venv/"bin/pip", "install", "-r", "requirements-mlx.txt", "-v"
       system venv/"bin/pip", "install", "-r", "requirements-cohere-mlx.txt", "-v"
+      system venv/"bin/pip", "install", "-r", "requirements-cohere-nano.txt", "-v"
 
       if build.with? "nvidia"
         ohai "Installing NVIDIA requirements"
