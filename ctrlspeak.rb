@@ -1,8 +1,8 @@
 class Ctrlspeak < Formula
   desc "Minimal speech-to-text utility for macOS"
   homepage "https://github.com/patelnav/ctrlspeak"
-  url "https://github.com/patelnav/ctrlspeak/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "ca8aa0a33eba212fc1f9ab65fa77d121f8001d110854f984f6151edf059cd884"
+  url "https://github.com/patelnav/ctrlspeak/archive/refs/tags/v1.9.0.tar.gz"
+  sha256 "752269c2fd384c020357e10506704b17e9fef14892dd5c4dfee2e5b168ba0266"
   license "MIT"
   head "file:///Users/navpatel/Developer/ctrlspeak", using: :git, branch: "main"
 
